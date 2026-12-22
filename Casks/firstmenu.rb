@@ -10,9 +10,10 @@ cask "firstmenu" do
   depends_on macos: :tahoe
 
   app "firstmenu.app"
+  binary "#{appdir}/firstmenu.app/Contents/Helpers/firstmenu"
 
   postflight_steps do
-    run "/usr/bin/xattr", args: ["-d", "com.apple.quarantine", "{{appdir}}/firstmenu.app"], must_succeed: false
+    run "/usr/bin/xattr", args: ["-dr", "com.apple.quarantine", "{{appdir}}/firstmenu.app"], must_succeed: false
   end
 
   zap trash: "~/Library/Preferences/space.v1n.firstmenu.plist"
