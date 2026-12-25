@@ -1,6 +1,6 @@
 cask "firstmenu" do
-  version "0.18.0"
-  sha256 "e9251d017fc8b9c5a735036686d0f1565a7b44e781cf5ba9885642d4bd6e44f2"
+  version "0.18.1"
+  sha256 "2eaa03912404e5f2447901cd1b29a4f08ea0affbf0302c1e7f2bc805e042122c"
 
   url "https://github.com/v1nvn/homebrew-tap/releases/download/firstmenu-v#{version}/firstmenu-#{version}.zip"
   name "FirstMenu"
